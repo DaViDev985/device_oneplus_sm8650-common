@@ -11,6 +11,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_ven
 
 # DerpFest flags
 DERPFEST_BUILD_TYPE := Official
+TARGET_SUPPORTS_NOTIFICATION_SUMMARIES := true
 
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
